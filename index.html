@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Dream</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particles"></div>
+<section class="room active" id="room1">
+  <h1>Somewhere between time and memory,<br>this place exists.</h1>
+  <button onclick="nextRoom()">Enter</button>
+</section>
+
+<section class="room" id="room2">
+
+  <div class="window-frame" onclick="openWindow()">
+    <div class="window-glass">
+      <img src="images/photo1.jpg" alt="Memory through time">
+    </div>
+  </div>
+
+  <p class="window-text">
+    I remember the exact moment<br>
+    I realized this was forever.
+  </p>
+
+  <button onclick="nextRoom()">Continue</button>
+
+</section>
+
+
+<section class="room" id="room3">
+
+  <div class="envelope" id="envelope">
+    <div class="seal">✦</div>
+    <div class="envelope-text">Open Letter</div>
+  </div>
+
+  <div id="letter">
+    <p>
+      You are calm to my chaos,<br>
+      and thunder to my stillness.<br><br>
+      The balance I didn't know I needed,<br>
+      but now can't imagine without.
+    </p>
+    <button onclick="nextRoom()">Come closer</button>
+  </div>
+
+</section>
+
+
+<section class="room" id="room4">
+  <img src="images/photo2.jpg">
+  <p>This is where forever<br>
+     became real.</p>
+  <button onclick="nextRoom()">Smile</button>
+</section>
+
+<section class="room" id="room5">
+  <img src="images/photo3.jpg">
+  <div class="scroll-container">
+  <div class="scroll" id="scroll">
+    <div class="scroll-text">
+      <p class="line">From the moment our paths crossed,</p>
+      <p class="line">even ordinary days felt different.</p>
+      <p class="line">So here I am,<br>
+         asking gently…</p>
+      <p class="line highlight">Will you be my Valentine? ❤️</p>
+    </div>
+
+</section>
+
+<audio id="bg-music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
